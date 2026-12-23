@@ -39,8 +39,8 @@ sudo apt install build-essential cmake libx11-dev xorg xinit xterm xserver-xephy
 Clone the repository:
 
 ```sh
-git clone https://github.com/YOUR_USERNAME/NEMESIS_Desktop.git
-cd NEMESIS_Desktop
+https://github.com/vikossaurus/NemesisWM
+cd NemesisWM
 ```
 
 Compile:
