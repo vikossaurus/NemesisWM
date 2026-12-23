@@ -1,0 +1,25 @@
+# NEMESIS configuration (simple YAML-style format)
+# Keep each item as a name/command pair.
+desktop:
+  name: "NEMESIS"
+  background: "#171717"
+  foreground: "#eeeeee"
+  accent: "#8bd5a1"
+
+keys:
+  terminal: "Alt+Enter"
+  quit: "Alt+Shift+Q"
+
+menu:
+  title: "NEMESIS"
+  items:
+    - name: "Terminal"
+      command: "xterm"
+    - name: "File manager"
+      command: "thunar"
+    - name: "Web browser"
+      command: "firefox-esr"
+    - name: "Calculator"
+      command: "xcalc"
+    - name: "Close NEMESIS"
+      command: "nemesis-quit"
